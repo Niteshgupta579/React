@@ -1,0 +1,14 @@
+.a1:hover {
+    color: red;
+}
+
+.inner1 {
+    margin-left: 200px;
+}
+
+@media (max-width: 768px) {
+    .inner1 {
+        margin-left: 0;
+        text-align: center;
+    }
+}

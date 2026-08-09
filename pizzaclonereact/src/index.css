@@ -1,0 +1,10 @@
+.a{
+    margin-left: 250px;
+}
+.a1{
+    margin-left: 20px;
+}
+
+.a1:hover{
+    color:red;
+}

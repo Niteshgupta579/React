@@ -1,0 +1,57 @@
+.slide {
+    padding-top: 100px;
+    padding-left: 50px;
+    font-size: clamp(2rem, 5vw, 4rem);
+    color: white;
+}
+
+.side {
+    width: 90%;
+    max-width: 520px;
+    min-height: 450px;
+}
+
+.para {
+    padding-left: 50px;
+    color: white;
+    font-size: 18px;
+}
+
+.home {
+    background-image: url("hero-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+
+.button {
+    margin-left: 50px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+    .slide {
+        padding-top: 70px;
+        padding-left: 20px;
+        font-size: 35px;
+        text-align: center;
+    }
+
+    .side {
+        width: 100%;
+        min-height: auto;
+    }
+
+    .para {
+        padding: 0 20px;
+        text-align: center;
+        font-size: 16px;
+    }
+
+    .button {
+        display: block;
+        margin: 20px auto;
+    }
+}

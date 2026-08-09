@@ -1,0 +1,32 @@
+ .cont{
+    margin-left: 10px;
+   min-height: 500px;
+ 
+    background:#222831 ;
+   
+ }
+ .img{
+    margin-left:25px;
+    padding-top:50px;
+    box-sizing: border-box;
+    padding-left: 30px;
+    padding-right: 20px;
+ }
+ .c1{
+     background:#222831 ;
+ }
+ .inner{
+    color:white;
+    padding-top: 250px;
+    padding-left: 10px;
+
+ }
+ .inner1{
+    color:white;
+    
+    padding-left: 10px;
+
+ }
+ .btn1 {
+    width: 150px;
+}
